@@ -1,8 +1,8 @@
-# AutoPublish Skills Lite
+# AutoPublish Lite — AI Blog QA Gate (Free)
 
 **9 automatic checks for an AI-written blog post before it goes live — 0 model calls, standard-library Python.**
 
-A small, deterministic QA gate that reads your Markdown draft and returns `PASS` or `FAIL` with the exact line of every problem. Free Lite edition (v1.1.1) — MIT licensed.
+A small, deterministic QA gate that reads your Markdown draft and returns `PASS` or `FAIL` with the exact line of every problem. This is **AutoPublish Lite — AI Blog QA Gate (Free)**, the free Lite edition (v1.1.1, MIT licensed) of **AutoPublish — AI Blog QA & Auto-Publisher** (the full kit adds publishers, URL live checks and five more skills).
 
 Python 3.10+ · standard library only (PyYAML optional) · macOS, Linux, Windows
 
@@ -68,7 +68,7 @@ No config file is needed — the defaults are built in. If you have a `config.ya
 
 ## Free Lite vs. full Kit
 
-| | Free Lite (this repo, $0) | AutoPublish Skills Kit — $19 Early Access |
+| | AutoPublish Lite — AI Blog QA Gate (Free) (this repo, $0) | AutoPublish — AI Blog QA & Auto-Publisher — $19 Early Access |
 |---|---|---|
 | 9-check deterministic QA gate (offline, 0 model calls, line numbers, JSON report, exit 0/1/2) | Yes | Yes |
 | Writing skills (`SKILL.md`) | 1 — `draft-writer` | 6 — `topic-radar`, `outline-builder`, `draft-writer`, `fact-check-gate`, `visual-qa-gate`, `publish-and-log` |
@@ -81,9 +81,9 @@ No config file is needed — the defaults are built in. If you have a `config.ya
 
 ## Links
 
-- **Free Lite kit (Gumroad, $0+ — pay what you want, $0 is fine):** https://2883596724609.gumroad.com/l/autopublish-skills-lite
-- **Full AutoPublish Skills Kit (Gumroad, $19 Early Access):** https://2883596724609.gumroad.com/l/autopublish-skills-kit
-- **dev.to write-up:** [A deterministic QA gate for AI-written blog posts (free Lite kit: 9 checks, no model calls)](https://dev.to/velqora/a-deterministic-qa-gate-for-ai-written-blog-posts-free-lite-kit-9-checks-no-model-calls-l)
+- **AutoPublish Lite — AI Blog QA Gate (Free)** (Gumroad, $0+ — pay what you want, $0 is fine): https://2883596724609.gumroad.com/l/autopublish-skills-lite
+- **AutoPublish — AI Blog QA & Auto-Publisher** (full kit — Gumroad, $19 Early Access): https://2883596724609.gumroad.com/l/autopublish-skills-kit
+- **dev.to write-up:** [AutoPublish Lite: Free AI Blog QA Gate (9 Checks, No LLM Calls)](https://dev.to/velqora/a-deterministic-qa-gate-for-ai-written-blog-posts-free-lite-kit-9-checks-no-model-calls-l)
 
 ## What the QA gate checks
 
@@ -144,4 +144,4 @@ This free edition reads local files only: it makes **no network request**, and i
 ## License
 
 MIT — see `LICENSE.txt`. You may use, modify and share this Lite edition.
-The paid AutoPublish Skills Kit is a separate, single-user commercial product.
+The paid AutoPublish — AI Blog QA & Auto-Publisher is a separate, single-user commercial product.
