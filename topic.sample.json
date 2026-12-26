@@ -1,0 +1,29 @@
+{
+  "status": "planned",
+  "title": "Balcony Vegetable Gardening for Beginners: A 30-Day Starter Plan",
+  "slug": "balcony-vegetable-gardening-30-day-starter-plan",
+  "primary_keyword": "balcony vegetable gardening",
+  "secondary_keywords": [
+    "container gardening for beginners",
+    "small space vegetable garden",
+    "balcony garden plan"
+  ],
+  "audience": "Apartment dwellers with a sunny balcony who want to grow food for the first time",
+  "search_intent": "informational",
+  "angle": "A realistic 30-day timeline that starts with a sun audit and ends with a first harvest, with costs and common mistakes",
+  "target_words": 1400,
+  "meta_description": "A realistic 30-day plan to start a productive balcony vegetable garden, from sun mapping and soil mix to watering and your first harvest.",
+  "tags": ["balcony-gardening", "container-gardening", "vegetables", "beginners"],
+  "internal_links": [
+    { "anchor": "soil mix guide", "url": "/balcony-garden/soil-mix-guide/" },
+    { "anchor": "watering schedule", "url": "/balcony-garden/watering-schedule/" },
+    { "anchor": "container size chart", "url": "/balcony-garden/container-size-chart/" }
+  ],
+  "external_sources": [
+    { "title": "Penn State Extension", "url": "https://extension.psu.edu/" },
+    { "title": "University of Minnesota Extension", "url": "https://extension.umn.edu/" },
+    { "title": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/" }
+  ],
+  "call_to_action": "Save the 30-day checklist and start with the sun audit this weekend",
+  "created_at": "2026-12-20"
+}
